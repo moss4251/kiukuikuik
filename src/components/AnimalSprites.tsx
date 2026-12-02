@@ -354,3 +354,35 @@ export const BeePeekingSprite: React.FC<{ size?: number; className?: string }> =
     </div>
   );
 };
+
+// Ant (蚂蚁)
+export const AntSprite: React.FC<{ size?: number; className?: string }> = ({ size = 26, className = '' }) => {
+  return (
+    <div
+      style={{ width: size, height: size * 0.75 }}
+      className={`relative select-none pointer-events-none ${className}`}
+    >
+      <svg
+        viewBox="0 0 60 45"
+        className="w-full h-full drop-shadow-xs overflow-visible"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        {/* Legs */}
+        <path d="M22 24 L14 36 M26 24 L24 38 M30 24 L36 36 M34 24 L44 34" stroke="#451a03" strokeWidth="1.6" strokeLinecap="round" />
+        {/* Antennae */}
+        <path d="M44 14 Q48 6, 54 8 M42 14 Q44 4, 48 4" stroke="#451a03" strokeWidth="1.4" strokeLinecap="round" />
+        {/* Abdomen (Rear) */}
+        <ellipse cx="14" cy="22" rx="9" ry="7" fill="#78350f" stroke="#451a03" strokeWidth="1" />
+        {/* Thorax (Middle) */}
+        <ellipse cx="26" cy="22" rx="5" ry="4.5" fill="#92400e" stroke="#451a03" strokeWidth="1" />
+        {/* Head */}
+        <ellipse cx="38" cy="19" rx="6.5" ry="5.5" fill="#78350f" stroke="#451a03" strokeWidth="1" />
+        {/* Eye */}
+        <circle cx="40" cy="18" r="1.5" fill="#ffffff" />
+        <circle cx="40.5" cy="17.8" r="0.9" fill="#18181b" />
+      </svg>
+    </div>
+  );
+};
+
